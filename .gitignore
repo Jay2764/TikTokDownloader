@@ -4,3 +4,6 @@
 *.xlsx
 *.csv
 *.spec
+
+# Keep shared Claude Code project settings tracked despite *.json above
+!.claude/settings.json
